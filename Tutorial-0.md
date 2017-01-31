@@ -185,7 +185,3 @@ There are a couple things to note:
 7. We pass the `root` element and the `UserView` to `Cascade.render()`.
 
 Now build the project and run the HTML file in your browser.  It should display your user in the HTML you specified.
-
-## Updating our Application
-
-We've successfully created a working Application.  When we run it, data is presented to the browser as intended.  But what happens if we want to change the data?  Currently, if we change the model, nothing.  Lucky for you, Cascade makes this simple.
