@@ -1,5 +1,3 @@
-# Getting Started
-
 Using Cascade requires only a few steps.  It's designed for TypeScript, but is completely compatible with pure JavaScript.  For the JavaScript startup guide, please see **Getting Started JavaScript**.
 
 ## Installing TypeScript
