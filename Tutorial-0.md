@@ -1,5 +1,3 @@
-# Tutorial 0
-
 In this tutorial, we take a look at Cascade, what it can do, and the fundamental parts of any Cascade project.  You should already have a TypeScript environment running, and have included Cascade in your project dependencies.
 
 ## Project Organization
